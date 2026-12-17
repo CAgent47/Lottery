@@ -85,7 +85,7 @@ class Backend:
         except sqlite3.Error:
             pass
 
-    # ---- Wheel cache ----------------------------------------------------
+    # ---- Wheel cache
 
     # ---- Wheel layout (order of the sectors) ----------------------------
 
