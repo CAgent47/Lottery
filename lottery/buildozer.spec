@@ -6,7 +6,7 @@ source.dir = .
 source.include_exts = py,png,jpg,ttf,html,css,js,svg,woff2,woff
 source.exclude_dirs = bin, .buildozer, __pycache__, .git
 source.exclude_patterns = *.bak, *.log, lottery.db, *.db
-version = 1.6.1
+version = 1.6.5.1
 
 # --- Branding (EIVAN / A1) ---
 icon.filename = %(source.dir)s/assets/brand/icon.png
