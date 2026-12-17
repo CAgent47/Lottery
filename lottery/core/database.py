@@ -165,7 +165,7 @@ class LotteryDatabase:
         }
         part = str(dest_path) + ".part"
         with open(part, "w", encoding="utf-8") as fh:
-            json.dump(data, fh, ensure_ascii=False, indent=1)
+            json.dump(data, fh, ensure_ascii=False, indent=4)
         os.replace(part, str(dest_path))
 
     @staticmethod
