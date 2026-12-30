@@ -2121,7 +2121,7 @@
     var tagWrap = $("#tagline"), devWrap = $("#devline");
     if (!tagWrap || !devWrap) return loginType;
     var tagEl = tagWrap.querySelector(".tl-text"), devEl = devWrap.querySelector(".term-text");
-    var TAG = "شانس خودتو امتحان کن", DEV = "Developer: CAgent_47";
+    var TAG = "شانس خودتو امتحان کن", DEV = "Developer: github.com/CAgent47";
     var token = 0, timers = [];
 
     var pending = 0;                              // timers still waiting to fire
